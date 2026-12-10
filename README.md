@@ -1,4 +1,5 @@
-## Hi there 👋
+## about me
+entertainment electrician and lighting designer based in new london, ct. i also do research in robotics with the autonomous agent learning lab at connecticut college.
 
 <!--
 **sayjexton/sayjexton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
