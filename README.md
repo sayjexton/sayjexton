@@ -3,7 +3,7 @@
 🤖 sometimes i do robotics research with the [autonomous agent learning lab](https://github.com/ConnAALL) at connecticut college <br>
 🐟 number one fish fan <br>
 🏒 rangers, sirens, and sea lions <br>
-🎗️ donate to [alliance for living](https://www.allianceforliving.org/donate) if yr cool
+🎗️ donate to [alliance for living](https://www.allianceforliving.org/donate) if you're cool
 
 <!--
 **sayjexton/sayjexton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
