@@ -1,8 +1,8 @@
 # jay fun facts
-⚡️ entertainment electrician and lighting designer based in new london, ct
-🤖 sometimes i do robotics research with the [autonomous agent learning lab](https://github.com/ConnAALL)
-🐟 number one fish fan
-🏒 rangers, sirens, and sea lions
+⚡️ entertainment electrician and lighting designer based in new london, ct <br>
+🤖 sometimes i do robotics research with the [autonomous agent learning lab](https://github.com/ConnAALL) <br>
+🐟 number one fish fan <br>
+🏒 rangers, sirens, and sea lions <br>
 
 <!--
 **sayjexton/sayjexton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
