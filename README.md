@@ -2,7 +2,7 @@
 ⚡️ entertainment electrician and lighting designer based in new london, ct <br>
 🤖 sometimes i do robotics research with the [autonomous agent learning lab](https://github.com/ConnAALL) at connecticut college <br>
 🐟 number one fish fan <br>
-🏒 rangers, sirens, and sea lions <br>
+🏒 rangers, victoire, and sea lions
 🎗️ donate to [alliance for living](https://www.allianceforliving.org/donate) if you're cool
 
 <!--
